@@ -21,7 +21,7 @@ function close(readable, options) {
     destruct readable
 }
 
-function Atom(read, write) {
+function Component(read, write) {
     return react
 }
 
@@ -37,15 +37,16 @@ function react(changesStream, options) {
     return input
 }
 
-function Compound(
+function Unit(
     mapping<query, react>
-    // Not sure how to do overlay
-    , overlay<query, fork>
 ) {
     return react
 }
 
-// Not sure ???
+function Overlay(mapping<query, func<prev, current>) {
+    return fork
+}
+
 function fork(changes) {
     return changes
 }
