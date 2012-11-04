@@ -1,0 +1,5 @@
+- http://haskell.cs.yale.edu/wp-content/uploads/2011/02/workshop-02.pdf
+- http://elm-lang.org/
+- http://www.haskell.org/haskellwiki/Functional_Reactive_Programming
+- http://conal.net/papers/push-pull-frp/
+- http://www.testblogpleaseignore.com/wp-content/uploads/2012/04/thesis.pdf
