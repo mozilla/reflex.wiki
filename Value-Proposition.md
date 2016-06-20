@@ -32,7 +32,7 @@ In contrast to [React][]+[Redux][] duo where store provider dictates updates fol
 - Races conditions are not only more apparent due to separate schedulers, but are significantly easier to reproduce since adjusting speed of render scheduler is trivial.
 
 - DOM mutations are well balanced due to render scheduler,
- which was one of the large advantages of [OM][] library over stock [React][]. It's worth reading a very influential "[The Future of JavaScript MVC Frameworks][[OM RAF]" post that played a significant role in [React][]'s success.
+ which was one of the large advantages of [OM][] library over stock [React][]. It's worth reading a very influential "[The Future of JavaScript MVC Frameworks][OM RAF]" post that played a significant role in [React][]'s success.
 
 
 #### Encapsulation
